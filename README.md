@@ -5,4 +5,4 @@
 
 Download project from Google Drive:
 
-[Download Project](https://drive.google.com/file/d/FILE_ID/view?usp=sharing)
+[Download Project](https://drive.google.com/drive/folders/1ZHNkkVLYc8unPfbw9N7uMlOZylT4VDJD?usp=drive_link)
